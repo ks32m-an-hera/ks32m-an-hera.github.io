@@ -139,11 +139,17 @@ test('접근성: 영어 페이지에 남은 한글 고유명사는 lang="ko"로 
   assert.ok(!read('index.html').includes('<span lang="ko">'));
 });
 
-test('접근성: 영어 초안 안내는 이름이 있는 랜드마크 안에 둔다', () => {
+// 초안 안내는 src/config.ts 의 showEnglishDraftNotice 하나로 켜고 끈다. 빌드 결과가 그 값과 같은지 본다.
+const draftNotice = /showEnglishDraftNotice:\s*true/.test(readFileSync('src/config.ts', 'utf8'));
+
+test('접근성: 영어 초안 안내는 설정을 따르고, 켜져 있으면 이름이 있는 랜드마크 안에 둔다', () => {
   for (const file of indexable) {
-    const notice = tags(read(file), 'aside').filter((a) => /\bdraft-notice\b/.test(attr(a, 'class') ?? ''));
-    assert.equal(notice.length, file.startsWith('en/') ? 1 : 0, file);
-    if (notice.length) assert.ok(attr(notice[0], 'aria-label'), `${file}: 랜드마크 이름이 없다`);
+    const marked = read(file).match(/<\w+\b[^>]*\bclass="[^"]*\bdraft-notice\b[^"]*"[^>]*>/g) ?? [];
+    assert.equal(marked.length, draftNotice && file.startsWith('en/') ? 1 : 0, `${file}: 초안 안내 개수`);
+    for (const tag of marked) {
+      assert.match(tag, /^<aside\b/, `${file}: 랜드마크가 아니다`);
+      assert.ok(attr(tag, 'aria-label'), `${file}: 랜드마크 이름이 없다`);
+    }
   }
 });
 

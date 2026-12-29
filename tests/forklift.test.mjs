@@ -2,6 +2,8 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 const page = (lang) => readFileSync(`dist/${lang === 'ko' ? '' : 'en/'}projects/forklift/index.html`, 'utf8');
+// 영어 초안 안내는 src/config.ts 의 showEnglishDraftNotice 를 따른다
+const draftNotice = /showEnglishDraftNotice:\s*true/.test(readFileSync('src/config.ts', 'utf8'));
 for (const lang of ['ko', 'en']) {
   const html = page(lang);
   test(`${lang}: includes the team demo inside the case study`, () => {
@@ -9,7 +11,7 @@ for (const lang of ['ko', 'en']) {
     assert.deepEqual([...html.matchAll(/data-scene="(\d+)"/g)].map(m => +m[1]), [0,51,82,118,160,202]);
     assert.ok(html.includes('2026.04.01') && html.includes('2026.11.30'), 'use full project dates');
     assert.ok(html.includes('Ghost LiDAR') && html.includes('robot_photo'));
-    assert.equal(html.includes('class="draft-notice"'),lang==='en');
+    assert.equal(html.includes('class="draft-notice"'), lang === 'en' && draftNotice);
     if (lang === 'en') assert.ok(!/[가-힣]/.test(html.replace(/<script[\s\S]*?<\/script>/g, '')), 'Korean copy left in the English study');
   });
 

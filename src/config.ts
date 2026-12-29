@@ -8,7 +8,7 @@ export const SITE = {
   /** 실제로 열려 있는 언어. 영어 페이지를 공개하면 'en'을 추가한다(언어 전환·hreflang이 함께 켜짐). */
   liveLocales: ['ko', 'en'] as Array<'ko' | 'en'>,
   /** 영어 페이지 위쪽 "초안" 안내. 검토가 끝나면 false. */
-  showEnglishDraftNotice: true,
+  showEnglishDraftNotice: false,
   /** 꼬리말 저작권 연도 */
   copyrightYear: 2026,
 };

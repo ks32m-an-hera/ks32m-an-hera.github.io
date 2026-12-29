@@ -1,4 +1,4 @@
-# Main page copy, English draft. Translated from ko.yaml (the source of truth).
+# Main page copy in English. Translated from ko.yaml (the source of truth).
 # Numbers, proper nouns and the scope of my role must stay identical to ko.yaml.
 name: Kwon Seungmin
 photo: ../../assets/profile/profile.jpg
@@ -6,7 +6,7 @@ photoAlt: Profile photo of Kwon Seungmin
 
 bio:
   short:
-    - I am a third-year Computer Engineering student at Hoseo University and an undergraduate researcher at NCLab. On the **autonomous forklift** project, an industry–academia collaboration with Zenix, I was responsible for LiDAR SLAM, autonomous navigation, and pallet recognition. I also take part in cybersecurity evaluation research and build web and app services myself.
+    - I am a third-year student in the Division of Computer Engineering at Hoseo University and an undergraduate researcher at NCLab. On the **autonomous forklift** project, an industry–academia collaboration with Zenix, I was responsible for LiDAR SLAM, autonomous navigation, and pallet recognition. I also take part in cybersecurity evaluation research and build web and app services myself.
   long:
     - I have been working as an undergraduate researcher at NETWORKCLOUD LAB (NCLab) since March 2026.
     - On the Zenix industry–academia autonomous forklift project, I was responsible for 2D LiDAR-based SLAM and autonomous navigation, and I built the pallet recognition dataset and the approach controller. I presented the asymmetric footprint design that came out of this work as a first-author poster at the Chungcheong Branch Conference of the Korea Institute of Information Security and Cryptology (KIISC).
@@ -58,9 +58,7 @@ wipNote: More will be added.
 
 activities:
   items:
-    # 영문 회사명은 아직 확인하지 못했다. 확인 전까지 받은 이름 그대로 둔다.
-    - text: Internship — 주식회사 아토링크
-      todo: 현장실습 기간 미정 · 영문 회사명 미정
+    - text: Internship — Attolink Co., Ltd. (1 month)
     - { text: Attended the AI·SW Talent Festival, date: "2026.11" }
     - { text: Volunteered at the AX Convergence Camp and the AI Creative Science Booth, date: "2026.11" }
     - { text: Made the NCLab recruitment poster, date: "2026.10" }
@@ -72,7 +70,7 @@ activities:
 
 certs:
   - { name: Craftsman Information Equipment Operation, date: "2021.07" }
-  - { name: Craftsman Electronic Apparatus, date: "2021.07" }
+  - { name: Craftsman Electronics, date: "2021.07" }
   - { name: Craftsman Fork Lift Truck Operator, date: "2024.06" }
-  - { name: Network Manager Level 2 (expired), todo: 취득 연월 미정 }
-  - { name: AI Utilization Specialist (private certification), todo: 취득 연월 미정 }
+  - { name: Network Manager Level 2 (expired) }
+  - { name: AI Utilization Specialist (private certification), date: "2026.12" }
