@@ -6,16 +6,16 @@ photoAlt: Profile photo of Kwon Seungmin
 
 bio:
   short:
-    - I am a third-year student in the Division of Computer Engineering at Hoseo University and an undergraduate researcher at NCLab. On the **autonomous forklift** project, an industry–academia collaboration with Zenix, I was responsible for LiDAR SLAM, autonomous navigation, and pallet recognition. I also take part in cybersecurity evaluation research and build web and app services myself.
+    - I am a third-year student in the Division of Computer Engineering at Hoseo University and an undergraduate researcher at NCLab. On the **autonomous forklift** project, an industry–academia collaboration with Zenix Robotics, I was responsible for LiDAR SLAM, autonomous navigation, and pallet recognition. I also take part in cybersecurity evaluation research and build web and app services myself.
   long:
     - I have been working as an undergraduate researcher at NETWORKCLOUD LAB (NCLab) since March 2026.
-    - On the Zenix industry–academia autonomous forklift project, I was responsible for 2D LiDAR-based SLAM and autonomous navigation, and I built the pallet recognition dataset and the approach controller. I presented the asymmetric footprint design that came out of this work as a first-author poster at the Chungcheong Branch Conference of the Korea Institute of Information Security and Cryptology (KIISC).
+    - On the Zenix Robotics industry–academia autonomous forklift project, I was responsible for 2D LiDAR-based SLAM and autonomous navigation, and I built the pallet recognition dataset and the approach controller. I presented the asymmetric footprint design that came out of this work as a first-author poster at the Chungcheong Branch Conference of the Korea Institute of Information Security and Cryptology (KIISC).
     - On a cyber resilience project led by KISA, I organized the IoCs of attack scenarios and compared them against real incident reports. In coursework and in my own time, I build services such as a search engine web service and a Korean-learning app.
 
 feature:
   title: Autonomous Forklift
   pitch: A small logistics robot that builds a map with a camera and LiDAR, drives itself, finds a pallet, and inserts its forks
-  meta: [Zenix industry–academia project, "2026.04 – 11", Team Ghost LiDAR, Undergraduate participating researcher]
+  meta: [Zenix Robotics industry–academia project, "2026.04 – 11", Team Ghost LiDAR, Undergraduate participating researcher]
   videoLabel: Autonomous forklift demo video by Team Ghost LiDAR
   videoCaption: Team Ghost LiDAR demo video · 4 min 28 s · no sound
   poster: ../../assets/forklift/video_poster.jpg
