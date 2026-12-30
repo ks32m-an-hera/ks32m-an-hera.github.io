@@ -4,7 +4,7 @@ import sitemap from '@astrojs/sitemap';
 import pruneFonts from './integrations/prune-fonts.mjs';
 
 export default defineConfig({
-  site: 'https://ksm031116-creator.github.io',
+  site: 'https://ks32m-an-hera.github.io',
   output: 'static',
   trailingSlash: 'always',
   // Astro 7 기본값('jsx')은 인라인 요소 사이 공백을 지운다. 한국어 문장 띄어쓰기를 지키려고 HTML 방식 유지.

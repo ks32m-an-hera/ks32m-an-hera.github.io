@@ -1,7 +1,7 @@
 // 사이트 전체 설정. 값 하나만 바꾸면 되는 것들을 모아 둔다.
 export const SITE = {
-  url: 'https://ksm031116-creator.github.io',
-  github: 'https://github.com/ksm031116-creator',
+  url: 'https://ks32m-an-hera.github.io',
+  github: 'https://github.com/ks32m-an-hera',
   email: 'ksm031116@gmail.com',
   /** CV 파일이 생기면 public/ 아래에 두고 경로를 적는다 (예: '/cv.pdf'). null이면 링크를 숨긴다. */
   cv: null as string | null,

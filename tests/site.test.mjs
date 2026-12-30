@@ -58,7 +58,7 @@ const tags = (html, name) => html.match(new RegExp(`<${name}\\b[^>]*>`, 'g')) ??
 const attr = (tag, key) => tag?.match(new RegExp(`\\b${key}="([^"]*)"`))?.[1];
 const meta = (html, name) =>
   attr(tags(html, 'meta').find((m) => [attr(m, 'name'), attr(m, 'property')].includes(name)), 'content');
-const SITE = 'https://ksm031116-creator.github.io';
+const SITE = 'https://ks32m-an-hera.github.io';
 const indexable = ['index.html', 'en/index.html', 'projects/forklift/index.html', 'en/projects/forklift/index.html'];
 const urlOf = (file) => `${SITE}/${file.replace(/index\.html$/, '')}`;
 
@@ -183,10 +183,10 @@ test('링크: 사이트 안 주소는 모두 실제 파일과 id를 가리키고
 
 // 공개하기로 한 바깥 주소. 새 링크를 넣을 때는 공개 저장소인지 확인하고 여기에 더한다.
 const PUBLIC_LINKS = [
-  'https://github.com/ksm031116-creator',
-  'https://github.com/ksm031116-creator/Galaxy-Repo',
-  'https://github.com/ksm031116-creator/Korean-Sign-Language-Study-and-Travel-Plan',
-  'https://github.com/ksm031116-creator/CI_TEST_Agent',
+  'https://github.com/ks32m-an-hera',
+  'https://github.com/ks32m-an-hera/Galaxy-Repo',
+  'https://github.com/ks32m-an-hera/Korean-Sign-Language-Study-and-Travel-Plan',
+  'https://github.com/ks32m-an-hera/CI_TEST_Agent',
   'https://github.com/NO1CXXDER/Expandra',
 ];
 
